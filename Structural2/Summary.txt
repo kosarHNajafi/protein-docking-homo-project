@@ -1,0 +1,100 @@
+1.D1BP93_VEIPT
+UPI00019C0AD1
+Hydroxylamine reductase
+
+2.F3B2V5_9FIRM
+UPI0002083135
+Desulfoferrodoxin
+
+3.A0A2W5KWT7_9CORY
+UPI000DB16171
+Fibronectin type-III domain-containing protein (Fragment)
+
+4.A0A2S7ZLE7_9FIRM
+UPI0007507EE7
+Rubrerythrin
+
+5.W1VMM1_STRPA
+UPI0003D6362B
+Glycinamide ribonucleotide synthetase (Fragment)
+
+6.D2ZSM3 (D2ZSM3_NEIM2)
+UPI000196D5E0
+Phosphoglycolate phosphatase
+
+7.A0A2T4TA75_9FIRM
+UPI000D1F0A97
+Cell wall-binding protein
+
+8.H1HWB9_9FIRM
+UPI000245F770
+Chaperonin GroEL
+
+9.A0A1E9MPU5_9NEIS
+UPI0008A61034
+Topoisomerase
+
+10.K0XE54_9FIRM
+UPI0002824FAD
+Cell wall-binding repeat protein
+
+# ID (protein uniparc id): https://www.uniprot.org/
+# Name: https://www.uniprot.org/
+# Organism: https://www.uniprot.org/
+# GS (gram stain): https://bacdive.dsmz.de/
+# SCL (subcellular localization): https://services.healthtech.dtu.dk/services/DeepLocPro-1.0/
+# SP1 (signal peptides): https://services.healthtech.dtu.dk/services/SignalP-6.0/
+# SP2 (Signal peptidase I & II cleavage sites in gram-negative bacteria): https://services.healthtech.dtu.dk/services/LipoP-1.0/
+# TMH (transmembrane helices): https://services.healthtech.dtu.dk/services/DeepTMHMM-1.0/
+# IDPs/IDRs1 (intrinsically disordered proteins and protein regions): IUPred3 | https://iupred3.elte.hu/
+# IDPs/IDRs2 (intrinsically disordered proteins and protein regions): AIUPred v2 | https://aiupred.elte.hu/
+
+ID                Name                                                          Organism                      GS                       SCL                SP1       SP2       TMH        IDPs/IDRs1       IDPs/IDRs2
+UPI00019C0AD1     Hydroxylamine reductase                                       Veillonella parvula           negative (species)       Cytoplasmic        False     False     False      False            False
+UPI0002083135     Desulfoferrodoxin                                             Lachnospiraceae bacterium     NaN                      NaN                False     False     False      False            False
+UPI000DB16171     Fibronectin type-III domain-containing protein (Fragment)     Corynebacterium propinquum    positve  (species)       Extracellular      False     False     False      True             True
+UPI0007507EE7     Rubrerythrin                                                  Veillonella tobetsuensis      negative (species)       Cytoplasmic        False     False     False      False            True              
+UPI0003D6362B     Glycinamide ribonucleotide synthetase (Fragment)              Streptococcus parasanguis     positive (species)       Cytoplasmic        False     False     False      True             True
+UPI000196D5E0     Phosphoglycolate phosphatase                                  Neisseria mucosa              negative (species)       Cytoplasmic        False     False     False      True             True
+UPI000D1F0A97     Cell wall-binding protein                                     Lachnospiraceae bacterium     NaN                      NaN                True      True      True       True             True
+UPI000245F770     Chaperonin GroEL                                              Stomatobaculum longum         variable (species)       Cytoplasmic        False     False     False      False            True
+UPI0008A61034     Topoisomerase                                                 Neisseria                     negative (genus)         Outer Membrane     True      True      True       False            True
+UPI0002824FAD     Cell wall-binding repeat protein                              Lachnoanaerobaculum           positive (genus)         Extracellular      True      True      True       False            True
+
+
+# ID: https://www.uniprot.org/
+# NetSurfP: protein secondary structure and relative solvent accessibility | https://services.healthtech.dtu.dk/services/NetSurfP-3.0
+# SignalP: https://services.healthtech.dtu.dk/services/SignalP-6.0/
+# LipoP: https://services.healthtech.dtu.dk/services/LipoP-1.0/
+# DeepTMHMM: https://services.healthtech.dtu.dk/services/DeepTMHMM-1.0/
+# IUPred3: https://iupred3.elte.hu/
+# AIUPred: https://aiupred.elte.hu/
+
+
+ID                NetSurfP      SignalP     LipoP       DeepTMHMM       IUPred3                 AIUPred
+UPI00019C0AD1     204           NaN         NaN         NaN             NaN                     NaN
+UPI0002083135     80            NaN         NaN         NaN             NaN                     NaN
+UPI000DB16171     268           NaN         NaN         NaN             [340:359][391:498]      [1][416:498]
+UPI0007507EE7     111           NaN         NaN         NaN             NaN                     [1:7]              
+UPI0003D6362B     93            NaN         NaN         NaN             [1:15]                  [1:22]
+UPI000196D5E0     187           NaN         NaN         NaN             [299:307]               [1:15]
+UPI000D1F0A97     266           [1:36]      [1:36]      [1:36]          [122:226]               [1:48][116:228]
+UPI000245F770     292           NaN         NaN         NaN             NaN                     [1:2][514:541]
+UPI0008A61034     74            [1:19]      [1:19]      [1:19]          NaN                     [1:44][72:95]
+UPI0002824FAD     358           [1:27]      [1:27]      [1:27]          NaN                     [1:28]
+
+
+# ID: https://www.uniprot.org/
+# Mature: Inferred
+
+ID                Mature
+UPI00019C0AD1     [1:521]           
+UPI0002083135     [1:124]            
+UPI000DB16171     -           
+UPI0007507EE7     -                
+UPI0003D6362B     -       
+UPI000196D5E0     -  
+UPI000D1F0A97     -   
+UPI000245F770     - 
+UPI0008A61034     -
+UPI0002824FAD     -

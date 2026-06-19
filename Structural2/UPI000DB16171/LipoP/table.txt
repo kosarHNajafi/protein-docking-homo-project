@@ -1,0 +1,7 @@
+# Sequence CYT score=-0.200913
+# Cut-off=-3
+Sequence	LipoP1.0:Best	CYT	1	1	-0.200913
+
+
+
+# NO PLOT made - less than 4 putative cleavage sites predicted

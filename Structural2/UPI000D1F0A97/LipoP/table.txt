@@ -1,0 +1,12 @@
+# Sequence SpI score=8.90881 margin=9.109723 cleavage=36-37
+# Cut-off=-3
+Sequence	LipoP1.0:Best	SpI	1	1	8.90881
+Sequence	LipoP1.0:Margin	SpI	1	1	9.109723
+Sequence	LipoP1.0:Class	CYT	1	1	-0.200913
+Sequence	LipoP1.0:Signal	CleavI	36	37	8.73957	# LTSFA|KTSSK
+Sequence	LipoP1.0:Signal	CleavI	34	35	4.67504	# TPLTS|FAKTS
+Sequence	LipoP1.0:Signal	CleavI	29	30	3.95295	# SFIVS|TPLTS
+Sequence	LipoP1.0:Signal	CleavI	28	29	3.13204	# SSFIV|STPLT
+Sequence	LipoP1.0:Signal	CleavI	27	28	0.850686	# SSSFI|VSTPL
+Sequence	LipoP1.0:Signal	CleavI	31	32	-0.268813	# IVSTP|LTSFA
+Sequence	LipoP1.0:Signal	CleavI	30	31	-1.5733	# FIVST|PLTSF
