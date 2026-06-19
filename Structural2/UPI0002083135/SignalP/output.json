@@ -1,0 +1,40 @@
+{
+  "INFO": {
+    "failedjobs": 0,
+    "size": 1
+  },
+  "CSV_FILE": "/services/SignalP-6.0/tmp/6A29DF40002B11B4693A68CF/prediction_results.txt",
+  "MATURE_FILE": "/services/SignalP-6.0/tmp/6A29DF40002B11B4693A68CF/processed_entries.fasta",
+  "GFF_FILE": "/services/SignalP-6.0/tmp/6A29DF40002B11B4693A68CF/output.gff3",
+  "ZIP_FILE": "/services/SignalP-6.0/tmp/6A29DF40002B11B4693A68CF/output_all_results.zip",
+  "SEQUENCES": {
+    "Sequence": {
+      "Name": "Sequence",
+      "Plot_eps": "/services/SignalP-6.0/tmp/6A29DF40002B11B4693A68CF/output_Sequence_plot.eps",
+      "Plot_png": "/services/SignalP-6.0/tmp/6A29DF40002B11B4693A68CF/output_Sequence_plot.png",
+      "Plot_txt": "/services/SignalP-6.0/tmp/6A29DF40002B11B4693A68CF/output_Sequence_plot.txt",
+      "Prediction": "Other",
+      "Likelihood": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Protein_types": [
+        "Other",
+        "Signal Peptide (Sec/SPI)",
+        "Lipoprotein signal peptide (Sec/SPII)",
+        "TAT signal peptide (Tat/SPI)",
+        "TAT Lipoprotein signal peptide (Tat/SPII)",
+        "Pilin-like signal peptide (Sec/SPIII)"
+      ],
+      "CS_pos": ""
+    }
+  },
+  "FORMAT": "all",
+  "ORG": "other",
+  "MODE": "slow-sequential",
+  "REGION_GFF_FILE": "/services/SignalP-6.0/tmp/6A29DF40002B11B4693A68CF/region_output.gff3"
+}

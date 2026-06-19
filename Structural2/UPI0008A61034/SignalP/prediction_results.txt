@@ -1,0 +1,3 @@
+# SignalP-6.0	Organism: Other	Timestamp: 20260611003428
+# ID	Prediction	OTHER	SP(Sec/SPI)	LIPO(Sec/SPII)	TAT(Tat/SPI)	TATLIPO(Tat/SPII)	PILIN(Sec/SPIII)	CS Position
+Sequence	SP	0.001379	0.996576	0.000738	0.000522	0.000434	0.000380	CS pos: 19-20. Pr: 0.9743

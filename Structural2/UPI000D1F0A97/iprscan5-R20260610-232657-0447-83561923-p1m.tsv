@@ -1,0 +1,15 @@
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	MobiDBLite	mobidb-lite	consensus disorder prediction	149	171	-	T	10-06-2026	-	-	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	ProSiteProfiles	PS51170	Cell wall-binding repeat profile.	254	273	9.314292	T	10-06-2026	IPR018337	Cell wall/choline-binding repeat	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	SignalP_GRAM_NEGATIVE	SignalP-noTM	SignalP-noTM	1	29	-	T	10-06-2026	-	-	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	ProSiteProfiles	PS51170	Cell wall-binding repeat profile.	296	315	8.917165	T	10-06-2026	IPR018337	Cell wall/choline-binding repeat	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	MobiDBLite	mobidb-lite	consensus disorder prediction	141	220	-	T	10-06-2026	-	-	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	Phobius	TRANSMEMBRANE	Region of a membrane-bound protein predicted to be embedded in the membrane.	12	32	-	T	10-06-2026	-	-	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	Phobius	CYTOPLASMIC_DOMAIN	Region of a membrane-bound protein predicted to be outside the membrane, in the cytoplasm.	1	11	-	T	10-06-2026	-	-	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	Gene3D	G3DSA:2.10.270.10	Cholin Binding	187	335	1.4E-27	T	10-06-2026	-	-	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	Phobius	NON_CYTOPLASMIC_DOMAIN	Region of a membrane-bound protein predicted to be outside the membrane, in the extracellular region.	33	336	-	T	10-06-2026	-	-	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	SUPERFAMILY	SSF69360	Cell wall binding repeat	233	335	2.88E-22	T	10-06-2026	-	-	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	MobiDBLite	mobidb-lite	consensus disorder prediction	191	220	-	T	10-06-2026	-	-	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	SignalP_GRAM_POSITIVE	SignalP-TM	SignalP-TM	1	36	-	T	10-06-2026	-	-	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	TMHMM	TMhelix	Region of a membrane-bound protein predicted to be embedded in the membrane.	13	35	-	T	10-06-2026	-	-	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	Pfam	PF19127	Choline-binding repeat	283	320	5.1E-7	T	10-06-2026	IPR018337	Cell wall/choline-binding repeat	-	-
+Sequence1	f60dbe6e814e1797e9e35340ab992419	336	Pfam	PF01473	Putative cell wall binding repeat	255	273	2.0	T	10-06-2026	IPR018337	Cell wall/choline-binding repeat	-	-

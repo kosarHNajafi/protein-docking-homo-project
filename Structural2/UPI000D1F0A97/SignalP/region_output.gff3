@@ -1,0 +1,4 @@
+## gff-version 3
+Sequence	SignalP-6.0	n-region	1	11	.	.	.	.
+Sequence	SignalP-6.0	h-region	12	32	.	.	.	.
+Sequence	SignalP-6.0	c-region	33	36	.	.	.	.
