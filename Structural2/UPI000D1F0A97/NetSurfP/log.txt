@@ -1,4 +1,0 @@
-# 2026-06-14 00:43 NetSurfP-3.0 Web: INFO     Started job 6A2DDD01003A074643D70692
-# 2026-06-14 00:43 NetSurfP-3.0 Web: INFO     Node: compute01
-# 2026-06-14 00:43 NetSurfP-3.0 Web: INFO     Loaded model (5.3 s), starting predictions..
-# 2026-06-14 00:43 NetSurfP-3.0 Web: INFO     Finished predictions (1.1 s, 1.1 s per sequence) ...

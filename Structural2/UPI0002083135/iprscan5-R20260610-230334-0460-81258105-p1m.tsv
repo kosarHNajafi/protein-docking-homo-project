@@ -1,9 +1,0 @@
-Sequence1	a5f25c0d3cedd5338269fc0b70a89529	124	SUPERFAMILY	SSF49367	Superoxide reductase-like	30	123	1.44E-27	T	10-06-2026	IPR036073	Desulfoferrodoxin, ferrous iron-binding domain superfamily	GO:0005506(InterPro)|GO:0016491(InterPro)	-
-Sequence1	a5f25c0d3cedd5338269fc0b70a89529	124	Gene3D	G3DSA:2.60.40.730	SOR catalytic domain	36	122	3.2E-28	T	10-06-2026	IPR036073	Desulfoferrodoxin, ferrous iron-binding domain superfamily	GO:0005506(InterPro)|GO:0016491(InterPro)	-
-Sequence1	a5f25c0d3cedd5338269fc0b70a89529	124	Pfam	PF06397	Desulfoferrodoxin, N-terminal domain	2	32	2.4E-8	T	10-06-2026	IPR004462	Desulfoferrodoxin, N-terminal domain	GO:0005506(InterPro)	-
-Sequence1	a5f25c0d3cedd5338269fc0b70a89529	124	SUPERFAMILY	SSF57802	Rubredoxin-like	2	33	4.87E-10	T	10-06-2026	-	-	-	-
-Sequence1	a5f25c0d3cedd5338269fc0b70a89529	124	PANTHER	PTHR36541	SUPEROXIDE REDUCTASE-RELATED	1	123	1.7E-22	T	10-06-2026	IPR051233	Desulfoferrodoxin superoxide reductase	-	-
-Sequence1	a5f25c0d3cedd5338269fc0b70a89529	124	NCBIfam	TIGR00319	desulfoferrodoxin FeS4 iron-binding domain	3	30	1.5E-8	T	10-06-2026	IPR004462	Desulfoferrodoxin, N-terminal domain	GO:0005506(InterPro)	-
-Sequence1	a5f25c0d3cedd5338269fc0b70a89529	124	CDD	cd00974	DSRD	4	31	1.88101E-9	T	10-06-2026	IPR004462	Desulfoferrodoxin, N-terminal domain	GO:0005506(InterPro)	-
-Sequence1	a5f25c0d3cedd5338269fc0b70a89529	124	Gene3D	G3DSA:2.20.28.100	-	1	34	4.7E-13	T	10-06-2026	IPR038094	Desulfoferrodoxin, N-terminal domain superfamily	-	-
-Sequence1	a5f25c0d3cedd5338269fc0b70a89529	124	Pfam	PF01880	Desulfoferrodoxin	38	122	2.3E-16	T	10-06-2026	IPR002742	Desulfoferrodoxin, ferrous iron-binding domain	GO:0005506(InterPro)|GO:0016491(InterPro)	-
