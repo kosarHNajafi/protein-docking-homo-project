@@ -11,7 +11,7 @@
 | Summary listing | A0A2T4TA75_9FIRM | UPI000D1F0A97 | Cell wall-binding protein | Lachnospiraceae bacterium | Summary.txt |
 | Structural folder + FASTA | >UPI000D1F0A97 status=active | UPI000D1F0A97 | Length=336 | sequence from FASTA | structural2_extracted/Structural2/UPI000D1F0A97/UPI000D1F0A97.fasta |
 
-## 2. Data copied from `Summary.txt`
+## 2. Data from `Summary.txt`
 
 | Field | Value |
 | --- | --- |
@@ -86,7 +86,7 @@ Source: `structural2_extracted/Structural2/UPI000D1F0A97/LipoP/table.txt`
 Source: `structural2_extracted/Structural2/UPI000D1F0A97/DeepTMHMM.txt`
 
 ```text
->Sequence | SP
+>Sequence | SP (check the file for sequence)
 # Sequence Length: 336
 # Sequence Number of predicted TMRs: 0
 Sequence signal 1 36
