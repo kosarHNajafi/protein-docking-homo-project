@@ -1,6 +1,3 @@
-# protein-docking
-https://molab.marimo.io/notebooks/nb_NNDtvVB9RMWRkErNVBcGH1
-
 # Source manifest
 
 The folder contains 10 protein-specific Markdown files.
