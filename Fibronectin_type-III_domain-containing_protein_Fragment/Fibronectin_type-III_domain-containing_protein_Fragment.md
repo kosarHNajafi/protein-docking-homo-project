@@ -71,7 +71,7 @@ Prediction row:
 Sequence	OTHER	0.999989	0.000000	0.000000	0.000000	0.000000	0.000000
 
 Region rows:
-No region rows found or file missing
+No region rows found
 ```
 
 ### 3.4 LipoP output
