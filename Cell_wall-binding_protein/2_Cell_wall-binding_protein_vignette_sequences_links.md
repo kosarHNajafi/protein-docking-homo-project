@@ -16,6 +16,15 @@ Taxonomic identifier: 712982
 lineage: cellular organisms > Bacteria (bacteria) > Bacillati > Bacillota (firmicutes)
 (Firmicutes) > Clostridia > Lachnospirales > Lachnospiraceae > unclassified
 Lachnospiraceae
+
+```
+Summary Conclusion:
+- 1:36 Signal peptide (SP)
+- 37–336 remains the biological mature region after signal-peptide removal
+- 187–336 remains the broader docking/modeling construct
+- 223–336 can be added as a CDD-supported compact docking/core construct.
+```
+
 <details>
 <summary><strong>Full protein sequence - UPI000D1F0A97</strong></summary>
 
@@ -53,19 +62,24 @@ common, hence there is no value in considering it for further homology analysis
 - 141-220 is predicted to be disordered
 - 187-335 are the main domain responsible for the cell wall binding(cwb) feature of the
 protein.
-- =>To sum up residues 187-335 are potential targets for homologues proteins and further investigations
+- => residues 187-335 are potential targets for homologues proteins and further investigations
 </details>
 
-## Step 2 — [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi)
-### Step 2.1 — [BLASTp against PDB](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
+## Step 2 -[CD NCBI]()
+[The strongest specific CDD hit :residues 223–336: PspC_relate_1](CDNCBI-UPI000D1F0A97.png)
+
+
+## Step 3 — [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi)
+### Step 3.1 — [BLASTp against PDB](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
 
 - The BLASTp-PDB result supports that the strongest detectable structural homology is concentrated in the C-terminal region, especially residues 187–336. The whole-protein BLAST result has low query coverage (~31%), while the 187–336 segment gives much higher query coverage (~69%) with strong E-values (~1e-17). This supports the InterPro interpretation that the main cell-wall-binding/choline-binding-like repeat region is located in the C-terminal part of the protein.
 - For docking and template-based structural interpretation, residues 187–336 are the most reliable region because they have the strongest PDB homology support. The N-terminal signal peptide region 1–36 should not be used for docking. Residues 37–140 have no significant PDB similarity and should be treated cautiously. The predicted disordered region around 141–187 may reduce modelling or docking reliability unless it is biologically required for binding.
-<details><summary><strong> Summary:</strong></summary>
+<details><summary><strong> Output Summary:</strong></summary>
   
 - 1.Residues 1:36-BLASTp-pdb Datasets: No significant similarity found.
 - 2.Residues 37:140-BLASTp-pdb Datasets:No significant similarity found.
 - 3.[Residues 187:336-BLASTp-pdb Datasets: NCBI-Blastp_UPI000D1F0A97_187-336.html](NCBI-Blastp_UPI000D1F0A97_187-336.html) : significant PDB similarity to choline-binding/cell-wall-binding proteins.
+- 4.[Residues 223-336 :BLASTp_PDB_223-336.png](BLASTp_PDB_223-336.png)
 
 <details>
 <summary><strong>Top 3 BLASTp-PDB hits — residues 187–336</strong></summary>
@@ -91,7 +105,10 @@ protein.
 </details>
 </details>
 
-### Step 2.2 — [PSI-BLAST against PDB](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
+### Step 3.2 — BLASTp against refseq 
+[Whole protein: NCBI-RefSeqBlastp_UPI000D1F0A97.html](NCBI-RefSeqBlastp_UPI000D1F0A97.html)
+
+### Step 3.3 — [PSI-BLAST against PDB](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch&LINK_LOC=blasthome)
 - Residues 1:36-PSI-BLAST-pdb Datasets: No significant similarity found
 - Residues 37:140-PSI-BLAST-pdb Datasets: No significant similarity found
 - [Residues 187:336-PSI-BLAST-pdb Datasets:NCBI-PSI-Blast_UPI000D1F0A97_187-336.html](NCBI-PSI-Blast_UPI000D1F0A97_187-336.html)
@@ -104,6 +121,7 @@ protein.
 | Chain A, Choline binding protein J<br>[Streptococcus pneumoniae TIGR4] | Strepto<br>coccus<br>pneum<br>oniae<br>TIGR4 | 77<br>.4 | 15<br>3 | 71<br>% | 4e<br>-1<br>7 | 41<br>.5<br>1<br>% | 303 | [6JYX_A](https://www.rcsb.org/structure/6JYX) |
 </details>
 
+- [Residues 223-336:]
 - [Whole protein 1-336 :
 <details>
 <summary><strong>Top 3 PSI-BLAST (Iteration 1) hits — whole protein</strong></summary>
@@ -117,7 +135,7 @@ protein.
 </details>
 </details>
 
-### Step 2.3 — [Clustered nr-BLASTp]
+### Step 3.4 — Clustered nr-BLASTp
 
 - [NCBI-NRBlastp_UPI000D1F0A97_1-36.html](NCBI-NRBlastp_UPI000D1F0A97_1-36.html)
 
@@ -169,11 +187,8 @@ The 1–36 residue segment does not produce meaningful structural matches in the
 
 </details>
 
-## Step 3 — [HHpred](https://toolkit.tuebingen.mpg.de/tools/hhpred)
-- Website: [HHpred job 37_140](https://toolkit.tuebingen.mpg.de/jobs/37_140)
-- username:Kosarhnajafi
-- email:hajnajafikosar@gmail.com
-- password: @pjl8zZ8AGsmll
+## Step 4 — [HHpred bioinformatics toolkit](https://toolkit.tuebingen.mpg.de/tools/hhpred)
+- Visit website html for complete outputs](HHpred _ UPI000D1F0A97.html)
 - 1_36 : E-Value>1
 
 <details>
@@ -250,7 +265,7 @@ The 1–36 residue segment does not produce meaningful structural matches in the
 
 </details>
 
-## Step 4 — HHpred:prot-BLAST / PSI-BLAST
+### Step 3.2 — HHpred Bioinformatic toolkit using prot-BLAST / PSI-BLAST method:
 - 1_36 : Low PLDDT
 <details>
 <summary><strong>Top nr-BLAST hit — residues 1–36</strong></summary>
@@ -259,16 +274,7 @@ The 1–36 residue segment does not produce meaningful structural matches in the
 |---|---|---|---:|---:|---:|---:|
 | 1 | [A0A660NE27_F1](https://alphafold.ebi.ac.uk/entry/A0A660NE27) | N-acetylmuramoyl-L-alanine amidase family protein UA=A0A660NE27 UI=A0A660NE27_9FIRM | 2.78e-15 | 75.10 | 333 aa | 36 |
 
-<details>
-<summary><strong>AI Summary</strong></summary>
-
-The N-terminal region (residues 1–36) produced a significant nr-BLAST hit to an N-acetylmuramoyl-L-alanine amidase family protein (E-value = 2.78 × 10⁻¹⁵). However, the alignment spans only the queried 36-residue region and therefore does not imply that the entire protein belongs to the amidase family.
-
-Because residues 1–36 overlap the signal peptide predicted by InterPro, SignalP, LipoP, and DeepTMHMM, the match most likely reflects conservation of a secretion-associated N-terminal region among Gram-positive cell-wall-associated proteins rather than homology of the catalytic amidase domain itself.
-
-The result supports the conclusion that residues 1–36 represent a conserved N-terminal targeting/secretion segment, while the primary functional cell-wall-binding domain remains located in the C-terminal region (approximately residues 187–336).
-
-</details>
+residues 1–36 represent a conserved N-terminal targeting/secretion segment.
 </details>
 
 <details>
