@@ -4,6 +4,18 @@
 **UPI:** `UPI0003D6362B`  
 **File generated for:** PDB / TLR docking preprocessing decision notebook.
 
+# Summary
+- Length: 202 aa
+- Localization: Cytoplasmic
+- SignalP: no signal peptide
+- LipoP: no lipoprotein signal
+- DeepTMHMM: GLOB, 0 TMRs, inside 1–202
+- InterPro: phosphoribosylglycinamide synthetase / ATP-grasp enzyme domains
+- Disorder: short N-terminal disorder only
+- NetSurfP: folded soluble protein
+- Mature region: full available fragment, 1–202
+- Docking decision: exclude / low priority for TLR1–TLR2
+
 ## 1. Identity triple-check
 
 | Check | Entry/ID | UPI | Name/Length | Organism or localization | Source |
@@ -107,7 +119,6 @@ The N-terminal part of the fragment contains an ATP-grasp A-domain, supported by
 
 NetSurfP supports interpretation of UPI0003D6362B as a folded soluble protein with mixed alpha-helix, beta-strand, and coil content. The prediction is consistent with an intracellular enzyme fold. Any solvent-exposed residues predicted by NetSurfP should not be interpreted as bacterial cell-surface exposure; they only indicate residues exposed on the folded protein surface.
 
-Together with the cytoplasmic localization prediction, lack of SignalP/LipoP/DeepTMHMM membrane or secretion features, and InterPro annotation as a phosphoribosylglycinamide synthetase enzyme, indicate that this protein remains a low-priority/non-standard TLR1/TLR2 docking candidate.
 
 <details>
 <summary><strong>raw files</strong></summary>
