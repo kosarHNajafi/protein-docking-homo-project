@@ -1,0 +1,3 @@
+.CDGmY>.message{display:none}@supports selector(:has(*)){.CDGmY:has(nightingale-structure)>.message--info{display:grid;margin-block-start:.5em}.CDGmY:has(nightingale-structure[structure-id^=AF])>.message--warning{display:grid;margin-block-start:.5em;view-transition-name:--af-modal}.CDGmY:has(nightingale-structure[structure-id^=AF])>.message--warning.af-modal{position:absolute;inline-size:80%;margin-inline-start:10%;transform:translateY(100px);z-index:9}.CDGmY:has(nightingale-structure[structure-id^=AF]):has(.af-modal) .protvista-uniprot-structure__structure{filter:blur(10px)}}
+
+/*# sourceMappingURL=styles.fd5d97.css.map*/
