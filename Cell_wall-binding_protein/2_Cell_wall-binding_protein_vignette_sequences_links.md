@@ -1,5 +1,4 @@
-# Object:
-7.A0A2T4TA75_9FIRM
+# 7.A0A2T4TA75_9FIRM
 UPI000D1F0A97
 Cell wall-binding protein
 
