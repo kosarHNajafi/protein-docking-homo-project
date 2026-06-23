@@ -224,7 +224,7 @@ HHpred also detects apical-domain-type hits:
 
 </details>
 
-HHpred was run for the full-length UPI000245F770 sequence. 
+[HHpred was run for the full-length UPI000245F770 sequence.](HHpred_Bioinformatics_Toolkit.html)
 
 Overall, HHpred is consistent with CDD, InterPro, Swiss-Prot BLASTP, and PDB BLASTP.
 HHpred strengthens the choice of residues 183–374 as the preferred domain-level docking construct:

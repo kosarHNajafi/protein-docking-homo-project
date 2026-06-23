@@ -188,7 +188,7 @@ The 1–36 residue segment does not produce meaningful structural matches in the
 </details>
 
 ## Step 4 — [HHpred bioinformatics toolkit](https://toolkit.tuebingen.mpg.de/tools/hhpred)
-- Visit website html for complete outputs](HHpred _ Bioinformatics Toolkit.html)
+- [Visit website html for complete outputs](HHpred_Bioinformatics_Toolkit.html)
 - 1_36 : E-Value>1
 
 <details>
