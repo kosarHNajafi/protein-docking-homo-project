@@ -3,9 +3,6 @@
 The folder contains 10 protein-specific files each with its specific data and markdown report.
 Markdown contains summary of the pipepine,raw large outputs, and reference sources. 
 
-# Paper Document
-https://docs.google.com/document/d/1e2dLICKd3Hk6aoicPCkNajI6zGTQFCIDh8QbTJ9nKc0/edit?usp=sharing
-
 # Priority candidates for TLR1–TLR2 Docking
 
 ### 7. A0A2T4TA75_9FIRM
